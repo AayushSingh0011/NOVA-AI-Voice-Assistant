@@ -20,7 +20,7 @@ import calendar
 recognizer = sr.Recognizer()
 engine = pyttsx3.init()
 
-weatherapi = "a5f7eb5ce2e6f96d6cd28f03771ef215"
+weatherapi = " "
 
 DAVINCI_PATH = r"C:\Program Files\Blackmagic Design\DaVinci Resolve\Resolve.exe"
 
@@ -385,6 +385,7 @@ if __name__ == "__main__":
             pass
         except Exception as e:
             print("Error:", e)
+
 
 
 
